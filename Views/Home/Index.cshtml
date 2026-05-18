@@ -1,0 +1,221 @@
+﻿@{
+    ViewData["Title"] = "AMVA Practice";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/gestionContratos.css" />
+}
+
+<video autoplay muted loop playsinline" class="video">
+    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+</video>
+<div class="bg-black-video"></div>
+
+@* Este contenedor es para el encabezado de la página *@
+<div class="container-fluid encabezado">
+    <div class="row">
+        <div class="col-8">
+            <h1>Gestión de contratos</h1>
+            <p>¡Bienvenido/a al panel para gestionar la información contractual del AMVA!</p>
+        </div>
+        <div class="col-4">
+            <button class="btn btn-primary">Nuevo contrato</button>
+        </div>
+    </div>
+</div>
+
+@* Este contenedor tiene los filtros de búsqueda y las cantidades de contrato (total, activos, etc.) *@
+<div class="barra-fc">
+    <div class="container-fluid">
+        <div class="row row-fc">
+            <div class="col-4 row-item-fc">
+                <h6>Activos</h6>
+                <h3>12</h3>
+            </div>
+            <div class="col-4 row-item-fc">
+                <h6>Liquidados</h6>
+                <h3>10</h3>
+            </div>
+            <div class="col-3 row-item-fc">
+                <h6>Total de contratos</h6>
+                <h3>22</h3>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid">
+        <div class="row filters-row">
+            <div class="col-2 filter-item">
+                <label for="anioSearch">Año</label>
+                <input id="anioSearch" name="anioSearch" type="number" placeholder="Ej: 2026" class="form-control control" />
+            </div>
+            <div class="col-2 filter-item">
+                <label for="search">Buscar</label>
+                <input id="search" name="search" type="text" placeholder="Nro, tercero u objeto" class="form-control control" />
+            </div>
+            <div class="col-2 filter-item">
+                <label for="dependenciaSearch">Dependencia</label>
+                <select id="dependenciaSearch" name="dependenciaSearch" class="form-select control">
+                    <option value="">Ejemplo: Infraestructura Tecnológica </option>
+                </select>
+            </div>
+            <div class="col-2 filter-item">
+                <label for="estadoSearch">Estado</label>
+                <select id="estadoSearch" name="estadoSearch" class="form-select control">
+                    <option value="">Activo</option>
+                    <option value="">Liquidado</option>
+                </select>
+            </div>
+            <div class="col-2 filter-item">
+                <button class="btn btn-primary">Limpiar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Este contenedor tiene el listado de contratos y sus respectivas acciones *@
+<div class="listado">
+    <div class="titulo-listado">
+        <h3>Listado de contratos</h3>
+    </div>
+    <div class="row">
+        <div class="col-12">
+            <table class="tabla-contratos">
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Asociación</th>
+                        <th>Nro</th>
+                        <th>Año</th>
+                        <th>Contratista</th>
+                        <th>Supervisor</th>
+                        <th>Fecha de suscripción</th>
+                        <th>Tipo de contrato</th>
+                        <th>Objeto</th>
+                        <th>Dependencia</th>
+                        <th>Valor</th>
+                        <th>Solicitado por</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1928</td>
+                        <td>Contrato</td>
+                        <td>7</td>
+                        <td>2026</td>
+                        <td>Sebastián Zerpa Vanegas</td>
+                        <td>
+                            Sebastián Fernández<br /><br />
+                            Jorge Estrada<br /><br />
+                        </td>
+                        <td>19/12/2000</td>
+                        <td>Prestación de servicios profesionales y apoyo a la gestión</td>
+                        <td>Este es un objeto de ejemplo</td>
+                        <td>ADMINISTRATIVA Y FINANCIERA</td>
+                        <td>$64.000.000</td>
+                        <td>Jorge Mora</td>
+                        <td>Activo</td>
+                        <td>
+                            <button>Detalles</button>
+                            <button>Editar</button>
+                            <button>Eliminar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1928</td>
+                        <td>Contrato</td>
+                        <td>7</td>
+                        <td>2026</td>
+                        <td>Sebastián Zerpa Vanegas</td>
+                        <td>
+                            Sebastián Fernández<br /><br />
+                            Jorge Estrada<br /><br />
+                        </td>
+                        <td>19/12/2000</td>
+                        <td>Prestación de servicios profesionales y apoyo a la gestión</td>
+                        <td>Este es un objeto de ejemplo</td>
+                        <td>ADMINISTRATIVA Y FINANCIERA</td>
+                        <td>$64.000.000</td>
+                        <td>Jorge Mora</td>
+                        <td>Activo</td>
+                        <td>
+                            <button>Detalles</button>
+                            <button>Editar</button>
+                            <button>Eliminar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1928</td>
+                        <td>Contrato</td>
+                        <td>7</td>
+                        <td>2026</td>
+                        <td>Sebastián Zerpa Vanegas</td>
+                        <td>
+                            Sebastián Fernández<br /><br />
+                            Jorge Estrada<br /><br />
+                        </td>
+                        <td>19/12/2000</td>
+                        <td>Prestación de servicios profesionales y apoyo a la gestión</td>
+                        <td>Este es un objeto de ejemplo</td>
+                        <td>ADMINISTRATIVA Y FINANCIERA</td>
+                        <td>$64.000.000</td>
+                        <td>Jorge Mora</td>
+                        <td>Activo</td>
+                        <td>
+                            <button>Detalles</button>
+                            <button>Editar</button>
+                            <button>Eliminar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1928</td>
+                        <td>Contrato</td>
+                        <td>7</td>
+                        <td>2026</td>
+                        <td>Sebastián Zerpa Vanegas</td>
+                        <td>
+                            Sebastián Fernández<br /><br />
+                            Jorge Estrada<br /><br />
+                        </td>
+                        <td>19/12/2000</td>
+                        <td>Prestación de servicios profesionales y apoyo a la gestión</td>
+                        <td>Este es un objeto de ejemplo</td>
+                        <td>ADMINISTRATIVA Y FINANCIERA</td>
+                        <td>$64.000.000</td>
+                        <td>Jorge Mora</td>
+                        <td>Activo</td>
+                        <td>
+                            <button>Detalles</button>
+                            <button>Editar</button>
+                            <button>Eliminar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1928</td>
+                        <td>Contrato</td>
+                        <td>7</td>
+                        <td>2026</td>
+                        <td>Sebastián Zerpa Vanegas</td>
+                        <td>
+                            Sebastián Fernández<br /><br />
+                            Jorge Estrada<br /><br />
+                        </td>
+                        <td>19/12/2000</td>
+                        <td>Prestación de servicios profesionales y apoyo a la gestión</td>
+                        <td>Este es un objeto de ejemplo</td>
+                        <td>ADMINISTRATIVA Y FINANCIERA</td>
+                        <td>$64.000.000</td>
+                        <td>Jorge Mora</td>
+                        <td>Activo</td>
+                        <td>
+                            <button>Detalles</button>
+                            <button>Editar</button>
+                            <button>Eliminar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
